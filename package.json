@@ -1,0 +1,20 @@
+{
+  "name": "graphql-prisma-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "srcindex.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "prismamigrate": "prisma migrate dev --name init",
+    "prismagenerate": "prisma generate",
+    "test-db": "node test-db.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "graphql": "^15.8.0",
+    "express-graphql": "^0.12.0",
+    "prisma": "^5.12.0",
+    "@prisma/client": "^5.12.0",
+    "dotenv": "^16.3.1"
+  }
+}
